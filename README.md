@@ -12,8 +12,8 @@ These days I'm mostly playing with **Go**, **C#**, and **TypeScript**.
 - **[VeloDB](https://github.com/meteyarici/VeloDB)**  
   A fast, minimalist in‑memory key–value database for real‑time applications.
 
-- **[Laravel-10-Mobil-Api-Boilerplate](https://github.com/meteyarici/Laravel-10-Mobil-Api-Boilerplate)**  
-  A Laravel 10 starter for mobile backends with JWT auth, Swagger, and Apple / Google login.
+- **[Audio-Spectrum-Studio](https://github.com/meteyarici/Audio-Spectrum-Studio)**  
+  A free, local audio spectrum visualizer and music video rendering studio featuring real-time audio analysis, customizable visual effects, and MP4 / MOV export. Built with Node.js, FFmpeg, and ChatGPT.
 
 - **[go-test](https://github.com/meteyarici/go-test)**  
   My first steps in the Go ecosystem – small experiments and playground projects.
